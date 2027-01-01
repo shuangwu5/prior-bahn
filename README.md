@@ -1,20 +1,24 @@
-# Prior Bahn: reliable train routes with TabPFN-3.5
+<div id="user-content-toc" align="center">
+  <summary><h1>Prior Bahn</h1></summary>
+  <i>Predicting Reliable Train Routes with TabPFN-3.5</i>
+</div>
 
 Plan a train trip in Germany and see how likely each transfer works.
 The app predicts the delay of every train on the candidate routes with TabPFN-3.5, from what was known at the moment you ask, and sorts the routes by their planned arrival.
 
-Built for the Prior Labs TabPFN-3.5 Hackathon, on Deutsche Bahn data from September 2026.
+This project was built for the [Prior Labs TabPFN-3.5 Hackathon](https://platform.priorlabs.ai/hackathon-3.5) and won an honorable mention.
+For the submitted version, see the [`hackathon-submission`](https://github.com/shuangwu5/prior-bahn/tree/hackathon-submission) branch.
 
 > **Disclaimer.** This repository was written largely with AI assistance.
-> It was made only for a hackathon, to show a possible use case of TabPFN.
-> The code has not been reviewed in depth.
+> It was made mainly for a hackathon to demonstrate a potential use case of TabPFN.
+> The code has not been reviewed in depth yet.
 > Do not rely on it to plan real trips.
 
 https://github.com/user-attachments/assets/8088d23a-8d53-445e-9851-77d7b94acf13
 
-## The question
+## Motivation
 
-"My train is 8 minutes late now. Will I make my connection, or should I take another route?"
+*"My train is 8 minutes late now. Will I make my connection, or should I take another route?"*
 
 DB's own apps know the current delay, but they do not say how likely a 6-minute transfer is.
 This project answers that for every transfer of every route, and checks the answer against what actually happened.
@@ -185,4 +189,4 @@ If you are interested in this topic, have a look at it too.
 ## License
 
 The code is released under the [Apache License, Version 2.0](LICENSE).
-The data is not part of this license and keeps its own license (CC BY 4.0, see above).
+The data is not part of this license and keeps its own license as mentioned in the above section.
