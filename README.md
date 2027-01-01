@@ -1,7 +1,11 @@
 <div id="user-content-toc" align="center">
-  <summary><h1>Prior Bahn</h1></summary>
-  <i>Predicting Reliable Train Routes with TabPFN-3.5</i>
+  <ul type="none">
+    <summary><h1>Prior Bahn</h1></summary>
+    <summary><b><i>Predicting Reliable Train Routes with TabPFN-3.5</i></b></summary>
+  </ul>
 </div>
+
+---
 
 Plan a train trip in Germany and see how likely each transfer works.
 The app predicts the delay of every train on the candidate routes with TabPFN-3.5, from what was known at the moment you ask, and sorts the routes by their planned arrival.
